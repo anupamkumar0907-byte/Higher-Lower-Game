@@ -1,0 +1,6 @@
+solution.py
+__pycache__/
+*.pyc
+task.md
+task-info.yaml
+task-remote-info.yaml
